@@ -1,3 +1,17 @@
+### What is Spark ?
+<pre>Apache Spark is a unified analytics engine for big data processing, with built-in modules for 
+streaming, SQL, machine learning and graph processing.
+Spark is a fast and general processing engine compatible with Hadoop. It can run in Hadoop clusters 
+through YARN or in Spark's standalone mode, and it can process data in HDFS, HBase, Cassandra, Hive, 
+and any Hadoop InputFormat. It is designed to perform both batch processing (similar to MapReduce) 
+and new workloads like streaming, interactive queries, and machine learning.
+</pre>
+
+### Do I need Hadoop to run Spark?
+
+No, but if you run on a cluster, you will need some form of shared file system (for example, NFS mounted at the same path on each node). If you have this type of filesystem, you can just deploy Spark in standalone mode.
+
+
 Apache Spark is an open-source distributed general-purpose cluster computing framework with (mostly) in-memory data processing engine that can do ETL (Extract Transform Load), analytics, machine learning and graph processing on large volumes of data at rest (batch processing) or in motion (streaming processing) with rich concise high-level APIs for the programming languages: Scala, Python, Java, R, and SQL.
 
 

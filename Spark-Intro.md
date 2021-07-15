@@ -8,23 +8,23 @@ and new workloads like streaming, interactive queries, and machine learning.
 </pre>
 
 ### What are the features of Spark ? 
-
-**1.) Speed**
-<pre>> The main feature of Apache Spark is its in-memory cluster computing that increases the processing speed of an application.
+<pre> <code>
+1.) Speed
+> The main feature of Apache Spark is its in-memory cluster computing that increases the processing speed of an application. 
 > Spark runs up to 100 times faster than Hadoop MapReduce for large-scale data processing. It is also able to achieve this speed 
-through controlled partitioning. </pre>
+through controlled partitioning. </code>
 
-**2.)Powerful Caching** 
-<pre>> Simple programming layer  provides powerful caching and disk persistence capabilities. </pre>
+2.)Powerful Caching 
+> Simple programming layer  provides powerful caching and disk persistence capabilities. </pre>
 
-**3.) Deployment**
-<pre>It can be deployed through Mesos, Hadoop via YARN, or Spark's own cluster manager. </pre>
+3.) Deployment
+It can be deployed through Mesos, Hadoop via YARN, or Spark's own cluster manager. </pre>
 
-**4.) Real Time**
-<pre>It offers Real-Time computation and low latency because of in-memory computation.</pre>
+4.) Real Time 
+It offers Real-Time computation and low latency because of in-memory computation.</pre>
 
 **5.)Polygot**
-<pre>Spark provides high-level  APIs in Java, Scala , Python and R. Spark code can be written in any of these four languages. It also provides a shell in Scala and Python. </pre>
+Spark provides high-level  APIs in Java, Scala , Python and R. Spark code can be written in any of these four languages. It also provides a shell in Scala and Python. </pre>
 
 
 ### Spark Architecture 

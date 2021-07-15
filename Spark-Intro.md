@@ -29,6 +29,7 @@ through controlled partitioning.
 
 ### Spark Architecture 
 
+![sparkarch](https://github.com/ayushmathur94/Spark/blob/master/sparc.png)
 
 
 ### Do I need Hadoop to run Spark?

@@ -7,12 +7,26 @@ and any Hadoop InputFormat. It is designed to perform both batch processing (sim
 and new workloads like streaming, interactive queries, and machine learning.
 </pre>
 
+### What are the features of Spark ? 
+
+1.) Speed
+> The main feature of Apache Spark is its in-memory cluster computing that increases the processing speed of an application.
+> Spark runs up to 100 times faster than Hadoop MapReduce for large-scale data processing. It is also able to achieve this speed 
+through controlled partitioning.
+
+2.)Powerful Caching 
+> Simple programming layer  provides powerful caching and disk persistence capabilities.
+
+
+Spark Architecture 
+
+
+
 ### Do I need Hadoop to run Spark?
 
 No, but if you run on a cluster, you will need some form of shared file system (for example, NFS mounted at the same path on each node). If you have this type of filesystem, you can just deploy Spark in standalone mode.
 
 
-Apache Spark is an open-source distributed general-purpose cluster computing framework with (mostly) in-memory data processing engine that can do ETL (Extract Transform Load), analytics, machine learning and graph processing on large volumes of data at rest (batch processing) or in motion (streaming processing) with rich concise high-level APIs for the programming languages: Scala, Python, Java, R, and SQL.
 
 
 Spark Core

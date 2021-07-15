@@ -31,6 +31,33 @@ through controlled partitioning.
 
 ![sparkarch](https://github.com/ayushmathur94/Spark/blob/master/sparc.png)
 
+Driver Program in the Apache Spark architecture calls the main program of an application and creates SparkContext. A SparkContext consists of all the basic functionalities. Spark Driver contains various other components such as a DAG scheduler, Task Scheduler, 
+Backend Scheduler and Block Manager , which are responsible for translating the user-written code into jobs that are actually executed 
+on the cluster. 
+
+Spark Driver and Spark Context collectively watch over the job execution within the cluster. Spark Driver works with Cluster Manager 
+to manage various other jobs. Cluster Manager does the resource allocating work. And then, the Job is split into multiple smaller tasks
+which are further distributed to worker nodes.
+
+Whenever an RDD is created in the SparkContext, it can be distributed across many worker nodes and can also be cached there.
+
+Worker nodes execute the task assigned by the Cluster Manager and return it back to the SparkContext.
+
+An executor is responsible for the execution of these tasks. The lifetime of executors is the same as that of the Spark Application. If 
+we want to increase the performance of the system, we can increase the number of workers so that the jobs can be divided into more logical portions.
+
+STEP 1: The client submits spark user application code. When an application code is submitted, the driver implicitly converts user code that contains transformations and actions into a logically directed acyclic graph called DAG. At this stage, it also performs optimizations such as pipelining transformations.
+
+STEP 2: After that, it converts the logical graph called DAG into physical execution plan with many stages. After converting into a physical execution plan, it creates physical execution units called tasks under each stage. Then the tasks are bundled and sent to the cluster.
+
+STEP 3: Now the driver talks to the cluster manager and negotiates the resources. Cluster Manager launches executors in worker nodes on behalf of the driver. At this point, the driver will send the tasks to the executors based on data placement. When executor start, they register themselves with drivers. So, the driver will have a complete view of executors that are executing the task.
+
+STEP 4: During the course of execution of tasks, driver program will monitor the set of executors that runs. Driver node also schedules 
+future tasks based on data placement.
+
+
+
+
 
 ### Do I need Hadoop to run Spark?
 

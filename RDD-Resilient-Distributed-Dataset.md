@@ -1,10 +1,10 @@
 RDD 
 
 <pre>
-RDD known as Resilient Distributed Dataset in Spark is an Immutable (not susceptible to change / unchanging)
-distributed huge collection of object sets.
-Each RDD is split into multiple partitions (smaller units), which may be computed on different aspects of 
-nodes of the cluster. 
+RDD known as Resilient Distributed Dataset in Spark is an Immutable (not susceptible to change / 
+unchanging) distributed huge collection of object sets.
+Each RDD is split into multiple partitions (smaller units), which may be computed on different 
+aspects of nodes of the cluster. 
 </pre>
  
 <pre><em>RDD can be created in following distinct ways:

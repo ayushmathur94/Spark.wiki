@@ -22,4 +22,6 @@ The <b>map()</b> transformation takes in a function and applies it to each eleme
 
 The <b>filter()</b> transformation takes in a function and returns an RDD that only has elements that pass the filter() function.
 
+![mapfil](https://github.com/ayushmathur94/Spark/blob/master/mapfilter.png)
+
 

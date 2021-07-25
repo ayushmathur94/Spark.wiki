@@ -1,0 +1,30 @@
+Actions are cretain operations that returns a final value to the driver program or write data to an external storage system.
+Actions performed will force the evaluation of transformations required for the RDD they were called on.
+
+### Java error count records using actions.
+<pre>
+System.out.println("Input had" + badLinesRDD.count() + "concerning lines");
+System.out.println("Here are 10 examples : ");
+for(String line : badLinesRDD.take(10))
+{
+System.out.println(line);
+}
+
+</pre>
+
+Scala error count code 
+<pre> println("Input had" + badLinesRDD.count() + "concerning lines");
+      println("Here are 10 examples :");
+      badLinesRDD.take(10).foreach(print); 
+
+</pre>
+
+Python error count code : 
+<pre>print "Input had" + badLinesRDD.count() + "concerning lines"
+print "Here are 10 examples: "
+for line in badLinesRDD.take(10);
+print line
+</pre>
+
+In the above lines of code , take() is used to get elements in RDD at the driver program which are then iterated 
+to write an output to the driver.

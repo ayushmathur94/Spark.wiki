@@ -35,7 +35,14 @@ parallelize() method.
 <strong> parallelize() method in Python </strong>
 <em> lines = sc.parallelize(["pandas", "i like pandas"]) </em>
 
+</pre>
 
+### RDD Operations : 
+<pre>RDD performs two types of operations such as : 
+&bull; Transformations
+&bull; Actions
+
+</pre>
 
 
 

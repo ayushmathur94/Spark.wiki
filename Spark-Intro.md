@@ -1,3 +1,8 @@
+##What is an Iterative Approach ?
+
+An iterative method is a procedure that uses an initial value to generate a sequence of improving approximate solutions for a class of problem
+
+
 ### What is Spark ?
 <pre>Apache Spark is a unified analytics engine for big data processing, with built-in modules for 
 streaming, SQL, machine learning and graph processing.

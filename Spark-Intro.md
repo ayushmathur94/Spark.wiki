@@ -10,16 +10,9 @@ and R. Spark uses in-memory computation (via Random Access Memory) to achieve hi
 an optimized engine that supports general execution graphs. It is designed to perform both batch processing and 
 stream processing. Spark supports rich set of high level tools like SparkSQL for SQL and structured data processing,
 GraphX for graph processing , MLlib for machine learning and SparkStreaming. Spark Provides fast iterative access 
-to datasets.
- 
-
-
-  a unified analytics engine for big data processing, with built-in modules for 
-streaming, SQL, machine learning and graph processing.
-Spark is a fast and general processing engine compatible with Hadoop. It can run in Hadoop clusters 
-through YARN or in Spark's standalone mode, and it can process data in HDFS, HBase, Cassandra, Hive, 
-and any Hadoop InputFormat. It is designed to perform both batch processing (similar to MapReduce) 
-and new workloads like streaming, interactive queries, and machine learning.
+to datasets. It can run in cluster (like Hadoop Yarn or Apache Mesos) or in StandAlone Mode. Sprak can access data 
+from any of the Hadoop Data Source like Hbase, Cassandra, Hive, HDFS. Spark does not have its own storage system, it
+relies on HDFS or other file storage for storing the data.
 </pre>
 
 Spark can “run programs up to 100 times faster than Hadoop MapReduce in memory, or 10 times faster on disk.”

@@ -1,6 +1,6 @@
 ##What is an Iterative Approach ?
-
-An iterative method is a procedure that uses an initial value to generate a sequence of improving approximate solutions for a class of problem
+<pre> An iterative method is a procedure that uses an initial value to generate a sequence of improving 
+approximate solutions for a class of problem 
 
 
 ### What is Spark ?

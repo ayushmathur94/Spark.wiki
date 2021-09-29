@@ -5,13 +5,26 @@ ones.
 </pre>
 
 ### What is Spark ?
-<pre>Apache Spark is a unified analytics engine for big data processing, with built-in modules for 
+<pre>Spark is  fast general purpose cluster computing system. Spark provides high-level APIs in JAVA, Scala, Python and R.
+Spark uses in-memory computation (via Random Access Memory) to achieve high performance.  It provides an optimized engine that
+supports general execution graphs. It is designed to perform both batch processing and stream processing. Spark supports rich 
+set of high level tools like SparkSQL for SQL and structured data processing,
+GraphX for graph processing , MLlib for machine learning and SparkStreaming. Spark Provides fast iterative access to datasets.
+ 
+
+
+  a unified analytics engine for big data processing, with built-in modules for 
 streaming, SQL, machine learning and graph processing.
 Spark is a fast and general processing engine compatible with Hadoop. It can run in Hadoop clusters 
 through YARN or in Spark's standalone mode, and it can process data in HDFS, HBase, Cassandra, Hive, 
 and any Hadoop InputFormat. It is designed to perform both batch processing (similar to MapReduce) 
 and new workloads like streaming, interactive queries, and machine learning.
 </pre>
+
+Spark can “run programs up to 100 times faster than Hadoop MapReduce in memory, or 10 times faster on disk.”
+
+
+
 
 ### What are the features of Spark ? 
 <pre> 

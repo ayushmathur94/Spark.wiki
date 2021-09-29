@@ -5,8 +5,8 @@ ones.
 </pre>
 
 ### What is Spark ?
-<pre>Spark is  fast general purpose cluster computing system. Spark provides high-level APIs in JAVA, Scala,
-Python and R. Spark uses in-memory computation (via Random Access Memory) to achieve high performance. It provides 
+<pre>Spark is  fast general purpose cluster computing system. Spark provides high-level APIs in JAVA, Scala, Python 
+and R. Spark uses in-memory computation (via Random Access Memory) to achieve high performance. It provides 
 an optimized engine that supports general execution graphs. It is designed to perform both batch processing and 
 stream processing. Spark supports rich set of high level tools like SparkSQL for SQL and structured data processing,
 GraphX for graph processing , MLlib for machine learning and SparkStreaming. Spark Provides fast iterative access 

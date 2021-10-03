@@ -32,10 +32,6 @@
 
 18. Consistency , Accessibility , Partitioning   (hbase or mongo)
 
-19.
-
-
-
 Question: Can you explain how to minimize data transfers while working with Spark?
 Answer: Minimizing data transfers as well as avoiding shuffling helps in writing Spark programs capable of running reliably and fast. Several ways for minimizing data transfers while working with Apache Spark are:
 

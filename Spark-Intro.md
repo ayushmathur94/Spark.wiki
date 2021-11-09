@@ -11,7 +11,7 @@ ones.
 &bull; It provides an optimized engine that supports general execution graphs. 
 &bull; It is designed to perform both batch processing and stream processing. 
 &bull; Spark supports rich set of high level tools like SparkSQL for SQL and structured data processing, 
-GraphX for graph processing , MLlib for machine learning and SparkStreaming. 
+  GraphX for graph processing , MLlib for machine learning and SparkStreaming. 
 &bull; Spark Provides fast iterative access to datasets. 
 &bull; It can run in cluster (like Hadoop Yarn or Apache Mesos) or in StandAlone Mode. 
 &bull; Sprak can access data from any of the Hadoop Data Source like Hbase, Cassandra, Hive, HDFS.

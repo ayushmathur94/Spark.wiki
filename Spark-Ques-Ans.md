@@ -23,8 +23,20 @@ df1.join(df2 , on=[‘id’], how=‘outer’)
 * If there is a match, combined one row is created.
 * If there is no match, missing columns for that row are filled with null values.
 
+## upper, lower, length, split function in pyspark?
+1. Upper - To convert the value in uppercase. 
+2. Lower - To convert the value in Lowercase.
+3. Length - To get the length of the column.
+4. Split - To split the values of the column based on the separator.
 
+## How we can Rename a column?
+* Using withColumnRenamed method.
+* First parameter - Existing Column Name 
+* Second parameter - New Column Name
 
+<pre> 
+
+df.withColumnRenamed(“id”,”newId”)
 
 
 

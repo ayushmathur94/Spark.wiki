@@ -8,7 +8,21 @@ Data is often written in very small files and directories. This data may be spre
 The solution is to compact many small files into one larger file. Delta Lake has a mechanism for compacting small files:
 
 * Delta Lake supports the Optimize operation,which performs file compaction.
-* Small
+* Small files are compacted together into new larger files up to 1 gb.
+* The 1 gb size was determined by the Databricks optimization team as a trade - off between query speed and run-time performance when running Optimize.
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

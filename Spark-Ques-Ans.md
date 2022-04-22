@@ -38,7 +38,7 @@ df1.join(df2 , on=[‘id’], how=‘outer’)
 
 df.withColumnRenamed(“id”,”newId”)
 
-
+</pre>
 
 
 

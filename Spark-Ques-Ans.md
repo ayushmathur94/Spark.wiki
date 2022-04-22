@@ -11,11 +11,14 @@ The solution is to compact many small files into one larger file. Delta Lake has
 * Small files are compacted together into new larger files up to 1 gb.
 * The 1 gb size was determined by the Databricks optimization team as a trade - off between query speed and run-time performance when running Optimize.
 
+## what is Outer Join?
+OUTER join combines data from both dataframes, irrespective of 'on' column matches or not.
+<pre>
+on = [ key columns ] 
+how = [ join type ] 
 
-
-
-
-
+df1.join(df2 , on=[‘id’], how=‘outer’)
+</pre>
 
 
 

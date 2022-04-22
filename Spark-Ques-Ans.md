@@ -7,4 +7,14 @@ Data is often written in very small files and directories. This data may be spre
 
 The solution is to compact many small files into one larger file. Delta Lake has a mechanism for compacting small files:
 
-* Delta Lake supports the Optimize operation,which performs
+* Delta Lake supports the Optimize operation,which performs file compaction.
+* Small
+
+
+
+
+
+
+
+
+

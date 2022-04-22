@@ -20,13 +20,8 @@ how = [ join type ]
 df1.join(df2 , on=[‘id’], how=‘outer’)
 </pre>
 
-
-
-
-
-
-
-
+* If there is a match, combined one row is created.
+* If there is no match, missing columns for that row are filled with null values.
 
 
 

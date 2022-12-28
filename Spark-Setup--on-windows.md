@@ -39,5 +39,5 @@ using C:\BigData\spark3>
  submit a spark job using -:
  1. cd %SPARK_HOME% 
  2. cd bin
- 3. spark-submit --class "Main" --master local[2] "C:\JavaWorkSpace\Line_Count_Spark\target\Line_Count_Spark-0.0.1-SNAPSHOT.jar"
+ 3. spark-submit --class "com.utils.LineCountDemo" --master local[2] "C:\JavaWorkSpace\Line_Count_Spark\target\Line_Count_Spark-0.0.1-SNAPSHOT.jar"
 </pre>

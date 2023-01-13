@@ -399,3 +399,85 @@ Path filePath = new Path("/path/to/file");
 Please note that you should use the correct path of your namenode and also the correct path of the file you want to read, the code I provided is just an example, you should replace it with the correct values for your cluster.
 
 -----------------
+
+what is the role of core-site.xml and hdfs-site.xml ? At which path we keep them and do we have to configure them somewhere so that java spark job code can use them 
+
+core-site.xml and hdfs-site.xml are configuration files that are used by Hadoop to configure the HDFS and the Hadoop Common services.
+
+core-site.xml contains the configuration settings for the Hadoop Common services such as the HDFS Namenode and the Hadoop Job Tracker. It typically contains settings such as the HDFS filesystem URI, the HDFS block size, and the HDFS replication factor.
+
+hdfs-site.xml contains the configuration settings specific to HDFS, such as the location of the HDFS Namenode, the HDFS data block size, and the HDFS replica placement policy.
+
+Both files are typically located in the $HADOOP_CONF_DIR directory, which is usually located under the Hadoop installation directory. For example, in a typical Hadoop installation, you would find these files in the $HADOOP_HOME/etc/hadoop directory.
+
+To make these configuration files available to your Spark job, you will need to set the HADOOP_CONF_DIR environment variable to the directory containing these files before creating the SparkContext.
+
+<pre>
+
+System.setProperty("HADOOP_CONF_DIR", "path/to/hadoop/conf");
+
+
+</pre>
+
+You can also set the path of these configuration files to the classpath of your application so that spark job can use these files.
+
+By setting the HADOOP_CONF_DIR environment variable, Spark will automatically use these configuration files when connecting to HDFS.
+
+It's worth noting that you can also use the programmatic configuration way to set these properties, you can set these properties in your code, such as:
+
+<pre>
+conf.set("fs.defaultFS", "hdfs://namenode:8020");
+</pre>
+
+This will set the default filesystem to be hdfs and the namenode to namenode:8020, this way you don't need to set HADOOP_CONF_DIR or include core-site.xml and hdfs-site.xml files in the classpath.
+
+In summary, core-site.xml and hdfs-site.xml are configuration files that are used by Hadoop to configure the HDFS and the Hadoop Common services. core-site.xml contains the configuration settings for the Hadoop Common services and hdfs-site.xml contains the configuration settings specific to HDFS. These files are typically located in the $HADOOP_CONF_DIR directory, which is usually located under the Hadoop installation directory. To make these configuration files available to your Spark job, you will need to set the HADOOP_CONF_DIR environment variable
+
+------------------------------
+
+so if iam setting conf.set("fs.defaultFS", "hdfs://namenode:8020"); , i dont need to set System.setProperty("HADOOP_CONF_DIR", "path/to/hadoop/conf"); 
+
+
+That is correct, if you set the HDFS properties programmatically in your Spark job code, you don't need to set the HADOOP_CONF_DIR environment variable.
+
+By setting the fs.defaultFS property programmatically, Spark will use that value instead of looking for the configuration files in the HADOOP_CONF_DIR directory. This way you do not need to set the HADOOP_CONF_DIR environment variable or add the core-site.xml and hdfs-site.xml files to the classpath.
+
+It's a good practice to provide the required properties programmatically rather than relying on the Hadoop configuration files, this way you have more control over the configuration of your Spark job and you can easily switch between different HDFS clusters.
+
+
+----------------------------------
+
+what is the content of HADOOP_CONF_DIR
+
+The HADOOP_CONF_DIR environment variable is used to specify the directory that contains the Hadoop configuration files. The content of the HADOOP_CONF_DIR directory typically includes the following files:
+
+core-site.xml: Contains the configuration settings for the Hadoop Common services such as the HDFS Namenode and the Hadoop Job Tracker.
+hdfs-site.xml: Contains the configuration settings specific to HDFS, such as the location of the HDFS Namenode, the HDFS data block size, and the HDFS replica placement policy.
+yarn-site.xml: Contains the configuration settings for YARN (Yet Another Resource Negotiator), the resource manager in Hadoop.
+mapred-site.xml: Contains the configuration settings for the Hadoop MapReduce framework.
+workers: A file that lists the hostnames of the worker nodes in the Hadoop cluster.
+hadoop-env.sh: A shell script that sets up the environment for Hadoop, such as the JAVA_HOME and HADOOP_HOME environment variables.
+Additionally, it also contains some other files that are specific to the Hadoop version you are using and the specific configuration of your cluster.
+
+It is worth noting that, in some cases, the HADOOP_CONF_DIR directory may also include additional libraries and resources that are required by the Hadoop services.
+
+----------------
+
+HADOOP_CONF_DIR sample value
+
+The value of the HADOOP_CONF_DIR environment variable is the file system path to the directory that contains the Hadoop configuration files. The exact path will depend on your operating system and the location where you have installed Hadoop.
+
+Here are a few examples of possible values for HADOOP_CONF_DIR:
+
+On a Linux machine, if you have installed Hadoop in the /usr/local/hadoop directory, the value of HADOOP_CONF_DIR would be /usr/local/hadoop/etc/hadoop.
+On a Windows machine, if you have installed Hadoop in the C:\hadoop directory, the value of HADOOP_CONF_DIR would be C:\hadoop\etc\hadoop.
+On a Cloudera distribution, the value of HADOOP_CONF_DIR would be /etc/hadoop/conf
+Please note that these are just examples, the actual path of Hadoop configuration files depends on how and where you installed Hadoop on your system.
+
+You can find the location of these files by running the command hadoop classpath on your command prompt, it will give you the path of configuration files.
+
+
+
+
+
+

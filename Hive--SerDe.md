@@ -17,7 +17,8 @@ In summary, the role of serializer and deserializer in Hive is to convert the da
 
 <pre>
 
-Here is an example of creating a Hive table that stores JSON data and specifying the JSON SerDe to be used to read and write the data:
+Here is an example of creating a Hive table that stores JSON data and specifying the JSON SerDe to be used 
+to read and write the data:
 
 CREATE TABLE json_table (json_data string) 
 ROW FORMAT SERDE 'org.openx.data.jsonserde.JsonSerDe' 

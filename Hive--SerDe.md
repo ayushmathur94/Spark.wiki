@@ -23,17 +23,20 @@ to read and write the data:
 CREATE TABLE json_table (json_data string) 
 ROW FORMAT SERDE 'org.openx.data.jsonserde.JsonSerDe' 
 STORED AS TEXTFILE;
-In this example, we are creating a table called "json_table" with a single column called "json_data" of data type string.
+In this example, we are creating a table called "json_table" with a single column called "json_data" of data
+ type string.
 
-The ROW FORMAT SERDE clause is used to specify the SerDe to be used for the table. In this case, we are specifying the 
+The ROW FORMAT SERDE clause is used to specify the SerDe to be used for the table. In this case, we are 
+specifying the 
 'org.openx.data.jsonserde.JsonSerDe' SerDe, which is a built-in SerDe for reading and writing JSON data in Hive.
 
-The STORED AS TEXTFILE clause is used to specify the storage format for the table. In this case, we are specifying that the 
-data should be stored in a standard text format, which is the default format for Hive.
+The STORED AS TEXTFILE clause is used to specify the storage format for the table. In this case, we are specifying
+ that the data should be stored in a standard text format, which is the default format for Hive.
 
 Once this table is created, you can load data in json format into it and query it using HiveQL.
-Please note that the Serde package 'org.openx.data.jsonserde.JsonSerDe' is not part of the default hive distribution,
- you would need to download and add it to your classpath, in case it's not available in your hive distribution.
+Please note that the Serde package 'org.openx.data.jsonserde.JsonSerDe' is not part of the default hive
+distribution, you would need to download and add it to your classpath, in case it's not available in
+ your hive distribution.
 
 
 

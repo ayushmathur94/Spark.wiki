@@ -73,8 +73,8 @@ written by the custom SerDe specified in the ROW FORMAT SERDE clause, which will
 -----------------
 
 <pre>
-Here is an example of a Hive query that uses the ROW FORMAT SERDE clause to specify a built-in SerDe provided by
- Hive for reading and writing data in a table:
+Here is an example of a Hive query that uses the ROW FORMAT SERDE clause to specify a built-in SerDe
+provided by Hive for reading and writing data in a table:
 
 
 CREATE TABLE csv_table (id int, name string, address string)
@@ -83,18 +83,18 @@ WITH SERDEPROPERTIES ('separatorChar' = ',')
 STORED AS TEXTFILE;
 In this example, we are creating a table called "csv_table" with three columns: "id", "name", and "address".
 
-The ROW FORMAT SERDE clause is used to specify the built-in SerDe 'org.apache.hadoop.hive.serde2.OpenCSVSerde' to be
- used for the table. This SerDe is provided by Hive and is used to read and write data in CSV format.
+The ROW FORMAT SERDE clause is used to specify the built-in SerDe 'org.apache.hadoop.hive.serde2.OpenCSVSerde' 
+to be used for the table. This SerDe is provided by Hive and is used to read and write data in CSV format.
 
-The WITH SERDEPROPERTIES clause is used to set properties for the SerDe. In this case, we are specifying that the field 
-separator for the CSV data should be the ',' character.
+The WITH SERDEPROPERTIES clause is used to set properties for the SerDe. In this case, we are specifying that
+ the field separator for the CSV data should be the ',' character.
 
-The STORED AS TEXTFILE clause is used to specify the storage format for the table. In this case, we are specifying that
- the data should be stored in a standard text format, which is the default format for Hive.
+The STORED AS TEXTFILE clause is used to specify the storage format for the table. In this case, we are 
+specifying that the data should be stored in a standard text format, which is the default format for Hive.
 
-Once this table is created, you can load CSV data into it and query it using HiveQL. This table will be read and written
- by the built-in SerDe specified in the ROW FORMAT SERDE clause, which will use the CSV format and field separator specified 
-in the WITH SERDEPROPERTIES clause.
-Please note that this Serde package 'org.apache.hadoop.hive.serde2.OpenCSVSerde' is part of the Hive distribution but it's
- not available in all of the distribution.
+Once this table is created, you can load CSV data into it and query it using HiveQL. This table will be
+ read and written by the built-in SerDe specified in the ROW FORMAT SERDE clause, which will use the CSV format
+ and field separator specified  in the WITH SERDEPROPERTIES clause.
+Please note that this Serde package 'org.apache.hadoop.hive.serde2.OpenCSVSerde' is part of the Hive 
+distribution but it's not available in all of the distribution.
 </pre>

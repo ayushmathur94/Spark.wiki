@@ -44,7 +44,8 @@ Please note that the Serde package 'org.openx.data.jsonserde.JsonSerDe' is not p
 
 <pre>
 
-Here is an example of a Hive query that uses the ROW FORMAT SERDE clause to specify a custom SerDe for reading and writing data in a table:
+Here is an example of a Hive query that uses the ROW FORMAT SERDE clause to specify a custom SerDe for
+ reading and writing data in a table:
 
 Copy code
 CREATE TABLE custom_table (id int, name string, address string)

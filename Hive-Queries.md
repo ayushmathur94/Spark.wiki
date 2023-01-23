@@ -181,6 +181,26 @@ hadoop fs -rm -r hdfspath
 * <b>truncate delete data only , not metadata 
 * <b> drop table delete data as well as metadata 
 
+-------------------
 
+<b> How to truncate a partitioned external table in hive?
+<pre>
+i have external table abc <br>
 
+ hive> <b> truncate table abc;   </b>
+
+But, it is throwing me an error stating : Cannot truncate non-managed table abc.
+</pre>
+
+Make your table MANAGED first:
+
+hive> <b> ALTER TABLE abc SET TBLPROPERTIES('EXTERNAL'='FALSE'); <br>
+
+Then truncate
+
+hive> <b> truncate table abc;
+
+And finally you can make it external again:
+
+hive> <b>ALTER TABLE abc SET TBLPROPERTIES('EXTERNAL'='TRUE');
  

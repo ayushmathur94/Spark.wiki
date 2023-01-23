@@ -147,7 +147,8 @@ ORC -: Optimized Row Columnar file format provides a highly efficient way to sto
 
 <b>Row Format Delimited : 
 
-we are determining / specifying the limits on row with following format: 
+we are determining / specifying the limits on row with following format:
+ 
 <b>Fields Terminated by '\t' or ',' 
 
 <b>Lines Terminated by '\n'

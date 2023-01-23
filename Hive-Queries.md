@@ -166,8 +166,20 @@ used to define column separator
 
 ----------
 
+Q To delete external table metadata and data completely , 
+
+hive> Drop table tablename; 
+
+hive> truncate table tablename;
+
+spark.sql("Drop table <tablename>");
 
 
+or remove hdfs location :
+hadoop fs -rm -r hdfspath
+
+* <b>truncate delete data only , not metadata 
+* <b> drop table delete data as well as metadata 
 
 
 
